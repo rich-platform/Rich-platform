@@ -1,0 +1,31 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>RICH – Transactions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">RICH</div>
+    <a href="dashboard.html">الداشبورد</a>
+    <a href="wallet.html">المحفظة</a>
+    <a class="active" href="transactions.html">المعاملات</a>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><span>المعاملات</span></header>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>التاريخ</th><th>العملة</th><th>النوع</th><th>المبلغ</th><th>الحالة</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2026-02-08</td><td>USDT</td><td>إيداع</td><td>500</td><td class="ok">مكتملة</td></tr>
+          <tr><td>2026-02-07</td><td>BTC</td><td>سحب</td><td>0.02</td><td class="pending">قيد المعالجة</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

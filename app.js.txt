@@ -1,0 +1,4 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>function login(){
+  // تسجيل دخول تجريبي
+  window.location.href = "dashboard.html";
+}
